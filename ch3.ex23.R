@@ -62,7 +62,6 @@ mttkrp <- function(X_tens, A_list, k_mode) {
     return(B)
 }
 
-# equivalent in rTensor package: ttl 
 
 # test objects 
 X_test <- array(c(1:8), rep(2, 3))
